@@ -234,6 +234,7 @@ To summarize, this survey makes the following key contributions to the literatur
   
 #### Efficient Reinforcement Learning without Length Reward
 
+- [Interleaved Reasoning for Large Language Models via Reinforcement Learning](https://arxiv.org/abs/2505.19640) ![](https://img.shields.io/badge/abs-2025.05-red)
 - [Concise Reasoning via Reinforcement Learning](https://arxiv.org/abs/2504.05185v1) ![](https://img.shields.io/badge/abs-2025.04-red)
 - [Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning](https://arxiv.org/abs/2503.07572) ![](https://img.shields.io/badge/abs-2025.03-red)
 - [Think Smarter not Harder: Adaptive Reasoning with Inference Aware Optimization](https://arxiv.org/abs/2501.17974) ![](https://img.shields.io/badge/abs-2025.01-red)
